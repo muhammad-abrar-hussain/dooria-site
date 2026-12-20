@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LegalLayout, type LegalSection } from "@/components/LegalLayout";
 
 const EFFECTIVE_DATE = "6 August 2026";
-const LAST_UPDATED = "6 August 2026";
+const LAST_UPDATED = "21 December 2026";
 
 const sections: LegalSection[] = [
   {
@@ -46,9 +46,11 @@ const sections: LegalSection[] = [
     body: (
       <p>
         The Service is offered <strong>only to users in Pakistan</strong>. This Policy applies to
-        all users of the Service — customers and, where relevant, restaurant partners and business
-        applicants who interact with us through the Service. The Service is not directed to, or
-        intended for, users outside Pakistan.
+        all users of the Service — customers, restaurant partners, business applicants, and the
+        delivery riders who use the <strong>Dooria Rider</strong> app. Riders are covered in detail
+        in <a href="#delivery-riders">Delivery Riders (Dooria Rider app)</a>, which describes the
+        additional data we collect from them, including continuous background location while they
+        are on shift. The Service is not directed to, or intended for, users outside Pakistan.
       </p>
     ),
   },
@@ -121,7 +123,12 @@ const sections: LegalSection[] = [
 
         <p>
           We do <strong>not</strong> knowingly collect special categories of data (such as
-          religious, political, health, or biometric data). Please do not submit such data to us.
+          religious, political, or health data). Please do not submit such data to us.
+        </p>
+        <p>
+          We do not generate or store biometric identifiers. Delivery riders are asked for identity
+          photographs, and we neither derive a faceprint from them nor run any face-recognition
+          system over them — see <a href="#delivery-riders">Delivery Riders (Dooria Rider app)</a>.
         </p>
       </>
     ),
@@ -322,7 +329,143 @@ const sections: LegalSection[] = [
         features (detecting your address, showing nearby restaurants, and delivery). You can enable
         or disable location access at any time through your device's system settings. Disabling
         location may limit some features, such as automatic address detection.
+        <br />
+        <br />
+        Delivery riders are different, and are covered separately. The Dooria Rider app collects
+        precise location{" "}
+        <strong>continuously and in the background while a rider is on shift</strong>, because
+        deliveries are assigned by proximity. See{" "}
+        <a href="#delivery-riders">Delivery Riders (Dooria Rider app)</a> for what is collected, for
+        how long, and who can see it.
       </p>
+    ),
+  },
+  {
+    id: "delivery-riders",
+    title: "Delivery Riders (Dooria Rider app)",
+    body: (
+      <>
+        <p>
+          This section applies if you use <strong>Dooria Rider</strong>, our separate app for
+          delivery riders. It is in addition to the rest of this Policy, and it describes data we
+          collect from riders that we do not collect from customers. If you are a customer, nothing
+          in this section applies to you.
+        </p>
+
+        <h3>A. Shift location, including in the background</h3>
+        <p>
+          Dooria assigns deliveries by <strong>proximity</strong>: when a restaurant needs an order
+          collected, we offer it to the nearest available riders. Your position is therefore what
+          decides which jobs you are offered, and a rider we cannot locate is offered nothing.
+        </p>
+        <p>
+          While you are <strong>on shift</strong>, the Rider app collects your precise location{" "}
+          <strong>continuously, including when the app is closed or not in use</strong>. This is
+          necessary because a shift lasts hours and a phone spends most of it locked in a pocket;
+          foreground-only location would stop you receiving work every time your screen turned off.
+          Android shows a permanent notification while this is happening, so you can always see that
+          you are being located.
+        </p>
+        <p>
+          <strong>Location collection stops when you go off shift.</strong> It is tied to the shift
+          switch in the app, not to the app being installed. We do not collect your location when
+          you are off shift, and we do not collect it at all before you have both read the in-app
+          disclosure and granted the permission.
+        </p>
+        <p>
+          <strong>We keep only your latest position, not a history.</strong> Each report overwrites
+          the previous one. We do not build or retain a trail of where you have been, and we cannot
+          reconstruct your movements over a shift, a day or a month.
+        </p>
+        <p>
+          While you are carrying a specific order, the restaurant that gave you that order can see
+          your name, your phone number and your last reported position, so they can tell a waiting
+          customer where their food is and reach you if something is wrong. That access is limited
+          to the order you are carrying and{" "}
+          <strong>ends when the delivery is completed or cancelled</strong>. Restaurants cannot see
+          riders who are not carrying their order, cannot see you between jobs, and are never shown
+          a history of your movements.
+        </p>
+
+        <h3>B. Identity photographs (selfies)</h3>
+        <p>
+          When you apply to ride, and again when you sign in to start work, the Rider app asks you
+          to take a <strong>selfie with your device&apos;s front camera</strong>. We use these
+          photographs for one purpose: to confirm that the person holding the phone and accepting
+          deliveries is the person whose rider account it is.
+        </p>
+        <p>
+          This matters because an approved rider account grants access to customers&apos; names,
+          phone numbers and home addresses, and to cash collected at the door. A shared, sold or
+          stolen rider login would hand all of that to someone Dooria has never reviewed.
+        </p>
+        <ul>
+          <li>
+            <strong>At application:</strong> your selfie is reviewed by Dooria staff as part of
+            deciding whether to approve you. An application without one cannot be approved.
+          </li>
+          <li>
+            <strong>At sign-in:</strong> a fresh selfie is required before you can go on shift. We
+            keep a record of each check-in photograph and the time it was taken.
+          </li>
+        </ul>
+        <p>
+          These photographs are stored on our image storage provider (see{" "}
+          <a href="#third-party-services">Third-Party Services</a>) and are visible only to Dooria
+          staff carrying out rider review and fraud investigation.{" "}
+          <strong>
+            They are never shown to customers or restaurants, never used for advertising, and never
+            sold or shared with any third party for their own purposes.
+          </strong>
+        </p>
+        <p>
+          <strong>We do not run facial recognition on them.</strong> We do not generate, derive or
+          store a faceprint, face template, or any other biometric identifier from your photographs,
+          and we do not use any automated face-matching system. Review is carried out by a person
+          looking at the photograph. For the avoidance of doubt, we do not treat these photographs
+          as biometric data because we do not extract biometric measurements from them, and we do
+          not ask you to submit any other special category of data.
+        </p>
+
+        <h3>C. Other rider data</h3>
+        <ul>
+          <li>
+            <strong>Account:</strong> your mobile number (how you sign in) and your name, which is
+            shown to the restaurant and the customer for the order you are carrying so they know who
+            is collecting and who is at the door.
+          </li>
+          <li>
+            <strong>City:</strong> where you intend to work, used to decide whether to approve your
+            application and whether Dooria operates in your area. It is not used to assign jobs.
+          </li>
+          <li>
+            <strong>Delivery records:</strong> which deliveries you were offered, which you
+            accepted, and the times you reported collecting and handing over each order. We keep the
+            time <em>you</em> report, as well as when the report reached us, because the gap between
+            the two is what settles a dispute about whether an order arrived.
+          </li>
+          <li>
+            <strong>Notification token:</strong> an anonymous device token so we can alert you to a
+            nearby job.
+          </li>
+        </ul>
+        <p>
+          We do <strong>not</strong> collect an advertising identifier from the Rider app, and the
+          app contains no advertising or analytics software.
+        </p>
+
+        <h3>D. Retention and your choices</h3>
+        <p>
+          You can turn off location permission, or go off shift, at any time — in both cases we stop
+          collecting your location, though you will not be offered deliveries while we cannot locate
+          you. You can withdraw from the fleet and request deletion of your rider account and its
+          photographs by writing to{" "}
+          <a href="mailto:dooria.support@gmail.com">dooria.support@gmail.com</a> or using{" "}
+          <a href="/delete-account">account deletion</a>. We may retain delivery and payment records
+          for the period required by applicable Pakistani law, and may retain a check-in photograph
+          for the duration of an open fraud or safety investigation, after which it is deleted.
+        </p>
+      </>
     ),
   },
   {
